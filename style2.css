@@ -1,0 +1,71 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.container{
+    width: 80%;
+    margin: auto;
+
+}
+header{
+    height: 70px;
+    background-color: grey;
+    padding: 10px 0px;
+
+
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+}
+.head .brand{
+font-size: 32px;
+text-decoration: none;
+color: whitesmoke;
+}
+nav ul{
+display: flex;
+list-style: none   ;
+background-color: blue;
+}
+nav li a{
+    display: block;
+color: white;
+min-width: 80px;
+background-color: blue;
+/* display: block;  y3ne klme 3m te5od mase7eta*/
+}
+.fform{
+    position: absolute;
+    top: 50%;
+    background-color: green;
+    text-align: center;
+    left: 50%;
+    padding: 20px;
+    transform: translate(-50%);
+}
+.fform h2{
+    font-size: 50px;
+    letter-spacing: 2px;
+    color: purple;
+    /* padding: ; bsa3dne kaber width wl height: ; b2lb */
+}
+.fform form input{
+    display: block;
+    width: 100%;
+margin: 5px 0px;
+height: 30px;
+
+border: 1px solid whitesmoke;
+padding: 5px;
+outline: none;
+}
+
+.fform form input[type="submit"] :hover{
+  
+opacity:.5px;
+}
+nav ul .user{
+    display: none;
+}

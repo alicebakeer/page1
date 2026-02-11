@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0%;
+    text-align: left;
+    box-sizing: border-box;
+    font-size: 20px;
+}
+body{
+    text-align: justify;
+
+}
+.header {
+  display: flex;
+  align-items: center; 
+  gap: 15px;   
+  background-color:rgb(2, 59, 78);
+  color: whitesmoke;     
+}
+
+.header h1 {
+  margin: 0;
+
+}
+
+.header i {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+h1{ font-size: 24px;
+    margin: 10px;
+    padding: 6px;
+    color:whitesmoke;
+}
+h3{
+    font-size: 24px;
+    color:rgb(2, 59, 78);
+    padding: 10px;
+}
+.form {
+  width: 350px;
+}
+
+.field {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;     
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  height: 35px;
+  border-radius: 20px;
+  border: 2px solid black;
+  padding-left: 10px;
+}
+
+.pay {
+  display: flex;
+  align-items: center; 
+  gap: 15px;   
+ color:rgb(2, 59, 78);
+    
+}
+
+
+.pay h3 {
+  margin: 0;
+
+}
+
+.pay i {
+  font-size: 20px;
+  cursor: pointer;
+}
+.navbar{
+    background-color: gray;
+    padding:10px 20px ;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+.navbar ul li{
+ 
+    position: relative;
+}
+.navbar ul li a{
+    color: white;
+    display: block;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+.navbar ul a:hover{
+
+    background-color: black;
+}
+.navbar>ul ul{
+position: absolute;
+top: 100%;
+left: 0;
+background-color: black;
+color: white;
+/* display: none; laa e5fe shi */
+min-width: 150px;
+display: none;
+}
+.navbar ul>li>ul>li>a{
+  
+    padding: 10px; 
+}
+
+.navbar ul>li:hover ul{
+ display: block;
+
+}
+.container {
+            max-width: 800px;
+            margin: 50px auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #34495e;
+        }
+        .highlight {
+            color: #e74c3c;
+            font-weight: bold;
+        }
